@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>🥭 Pregunta importante 🥭</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      background-color: #fff2cc;
+    }
+    h1 {
+      margin-top: 40px;
+    }
+    img {
+      width: 250px;
+      margin: 20px;
+    }
+    button {
+      font-size: 20px;
+      padding: 12px 25px;
+      margin: 10px;
+      cursor: pointer;
+    }
+    #no {
+      transition: transform 0.3s;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>¿Me regalas un mangitooo? 🥭🥺</h1>
+
+  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif">
+
+  <br>
+
+  <button id="si" onclick="acepto()">🥭 SÍ 🥭</button>
+  <button id="no" onclick="rechazo()">no</button>
+
+  <script>
+    let escala = 1;
+    let textosNo = ["porfis", "porfiss", "porfisss"];
+    let contador = 0;
+
+    function rechazo() {
+      if (contador < textosNo.length) {
+        document.getElementById("no").innerText = textosNo[contador];
+        contador++;
+      }
+      escala += 0.3;
+      document.getElementById("si").style.transform = `scale(${escala})`;
+    }
+
+    function acepto() {
+      document.body.innerHTML = `
+        <h1>Graciass negrito 💕<br>lo estaré esperando 🥰</h1>
+      `;
+    }
+  </script>
+
+</body>
+</html>
